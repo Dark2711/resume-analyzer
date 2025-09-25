@@ -17,8 +17,6 @@ An intelligent web application that helps job seekers optimize their resumes and
   - Skill gap identification
   - Constructive, actionable feedback
 
-- **Job Description Matching**  
-  Compare your resume with job descriptions and get a compatibility score.
 
 - **Dashboard & History**  
   Access a dashboard with your upload and analysis history.
